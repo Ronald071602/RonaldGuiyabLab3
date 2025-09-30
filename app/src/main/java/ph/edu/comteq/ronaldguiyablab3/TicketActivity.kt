@@ -43,7 +43,12 @@ fun TicketingPage() {
 
         Spacer(modifier = Modifier.height(20.dp))
 
-        Button(onClick = { /* TODO: add buy action */ }) {
+        Button(
+            onClick = { /* TODO: add buy action */ },
+            colors = ButtonDefaults.buttonColors(
+                containerColor = Color.Blue
+            )
+        ) {
             Text(text = "Buy Ticket")
         }
     }
